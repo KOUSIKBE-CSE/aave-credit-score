@@ -16,3 +16,6 @@ __pycache__/
 node_modules/
 *.log
 
+*.json
+aave-credit-score/data/user_transactions.json
+aave-credit-score/data/user_transactions.json
